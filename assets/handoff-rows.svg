@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 770" width="1000" height="770" role="img" aria-label="Five rows, each with the account that writes, the weak file or rule, and the account that runs it">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a1f"/><stop offset="1" stop-color="#1b1546"/></linearGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#5d5890" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="8" stroke="#5d5890" stroke-width="3" stroke-opacity="0.45"/></pattern>
+<clipPath id="all"><rect width="1000" height="770" rx="18"/></clipPath>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff3f9e"/></marker>
+<marker id="lm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c8ff3a"/></marker>
+<marker id="cy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38d8ff"/></marker>
+<marker id="mu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a59fc9"/></marker>
+</defs>
+<g clip-path="url(#all)">
+<rect width="1000" height="770" fill="url(#bg)"/><rect width="1000" height="770" fill="url(#dots)"/>
+<text x="40.0" y="50.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" fill="#efeaff" fill-opacity="1" text-anchor="start">EVERY HOP IS THE SAME TRICK: WRITE HERE, SOMEONE STRONGER RUNS IT</text>
+<text x="40.0" y="76.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">the account on the right of one row is the account on the left of the next row</text>
+<text x="40.0" y="112.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#5d5890" fill-opacity="1" text-anchor="start">WHO WRITES</text>
+<text x="325.0" y="112.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#5d5890" fill-opacity="1" text-anchor="start">THE WEAK SPOT</text>
+<text x="750.0" y="112.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#5d5890" fill-opacity="1" text-anchor="start">WHO RUNS IT</text>
+<rect x="40.0" y="124.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#8f89c4" stroke-width="1.6" /><rect x="40.0" y="124.0" width="210.0" height="92.0" rx="12" fill="#8f89c4" fill-opacity="0.1" />
+<text x="58.0" y="160.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#8f89c4" fill-opacity="1" text-anchor="start">anonymous</text>
+<text x="58.0" y="184.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">FTP login, no password</text>
+<text x="58.0" y="204.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">HOP 1</text>
+<line x1="252.0" y1="170.0" x2="322.0" y2="170.0" stroke="#8f89c4" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<text x="287.0" y="158.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#8f89c4" fill-opacity="1" text-anchor="middle">uploads</text>
+<rect x="325.0" y="124.0" width="350.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<rect x="325.0" y="124.0" width="350.0" height="92.0" rx="12" fill="url(#hatch)" fill-opacity="0.5" />
+<text x="343.0" y="156.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">incoming/  (FTP root)</text>
+<text x="343.0" y="180.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">drwxrwxrwx, world-writable</text>
+<text x="343.0" y="200.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">cron runs whatever is dropped in it</text>
+<line x1="677.0" y1="170.0" x2="747.0" y2="170.0" stroke="#38d8ff" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#cy)"/>
+<text x="712.0" y="158.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="middle">cron job</text>
+<rect x="750.0" y="124.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#38d8ff" stroke-width="1.6" /><rect x="750.0" y="124.0" width="210.0" height="92.0" rx="12" fill="#38d8ff" fill-opacity="0.14" />
+<text x="768.0" y="160.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="start">recon_user</text>
+<text x="768.0" y="184.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">shell as recon_user</text>
+<rect x="768.0" y="192.0" width="64.0" height="18.0" rx="9.0" fill="#38d8ff" fill-opacity="1" /><text x="800.0" y="204.6" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#0b0a1f" fill-opacity="1" text-anchor="middle">FLAG 1</text>
+<path d="M 855,220 L 855,242" fill="none" fill-opacity="0.9" stroke="#38d8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"></path>
+<rect x="40.0" y="244.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#38d8ff" stroke-width="1.6" /><rect x="40.0" y="244.0" width="210.0" height="92.0" rx="12" fill="#38d8ff" fill-opacity="0.1" />
+<text x="58.0" y="280.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="start">recon_user</text>
+<text x="58.0" y="304.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">its group may write the file</text>
+<text x="58.0" y="324.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">HOP 2</text>
+<line x1="252.0" y1="290.0" x2="322.0" y2="290.0" stroke="#38d8ff" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#cy)"/>
+<text x="287.0" y="278.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="middle">overwrites</text>
+<rect x="325.0" y="244.0" width="350.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<rect x="325.0" y="244.0" width="350.0" height="92.0" rx="12" fill="url(#hatch)" fill-opacity="0.5" />
+<text x="343.0" y="276.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">/opt/dev/backup.sh</text>
+<text x="343.0" y="300.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">-rwxrwxr-x dev_user dev_user</text>
+<text x="343.0" y="320.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">run by a scheduled job</text>
+<line x1="677.0" y1="290.0" x2="747.0" y2="290.0" stroke="#8c7bff" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<text x="712.0" y="278.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#8c7bff" fill-opacity="1" text-anchor="middle">timed job</text>
+<rect x="750.0" y="244.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#8c7bff" stroke-width="1.6" /><rect x="750.0" y="244.0" width="210.0" height="92.0" rx="12" fill="#8c7bff" fill-opacity="0.14" />
+<text x="768.0" y="280.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#8c7bff" fill-opacity="1" text-anchor="start">dev_user</text>
+<text x="768.0" y="304.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">shell as dev_user</text>
+<rect x="768.0" y="312.0" width="64.0" height="18.0" rx="9.0" fill="#8c7bff" fill-opacity="1" /><text x="800.0" y="324.6" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#0b0a1f" fill-opacity="1" text-anchor="middle">FLAG 2</text>
+<path d="M 855,340 L 855,362" fill="none" fill-opacity="0.9" stroke="#8c7bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"></path>
+<rect x="40.0" y="364.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#8c7bff" stroke-width="1.6" /><rect x="40.0" y="364.0" width="210.0" height="92.0" rx="12" fill="#8c7bff" fill-opacity="0.1" />
+<text x="58.0" y="400.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#8c7bff" fill-opacity="1" text-anchor="start">dev_user</text>
+<text x="58.0" y="424.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">owns the folder /opt/dev/bin</text>
+<text x="58.0" y="444.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">HOP 3</text>
+<line x1="252.0" y1="410.0" x2="322.0" y2="410.0" stroke="#8c7bff" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<text x="287.0" y="398.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#8c7bff" fill-opacity="1" text-anchor="middle">plants a ps</text>
+<rect x="325.0" y="364.0" width="350.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<rect x="325.0" y="364.0" width="350.0" height="92.0" rx="12" fill="url(#hatch)" fill-opacity="0.5" />
+<text x="343.0" y="396.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">/opt/dev/bin/ps</text>
+<text x="343.0" y="420.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">first folder in the service PATH</text>
+<text x="343.0" y="440.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">-rwxrwxr-x dev_user, 55 bytes</text>
+<line x1="677.0" y1="410.0" x2="747.0" y2="410.0" stroke="#c8ff3a" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#lm)"/>
+<text x="712.0" y="398.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="middle">timer</text>
+<rect x="750.0" y="364.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#c8ff3a" stroke-width="1.6" /><rect x="750.0" y="364.0" width="210.0" height="92.0" rx="12" fill="#c8ff3a" fill-opacity="0.14" />
+<text x="768.0" y="400.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="start">monitor_user</text>
+<text x="768.0" y="424.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">shell as monitor_user</text>
+<rect x="768.0" y="432.0" width="64.0" height="18.0" rx="9.0" fill="#c8ff3a" fill-opacity="1" /><text x="800.0" y="444.6" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#0b0a1f" fill-opacity="1" text-anchor="middle">FLAG 3</text>
+<path d="M 855,460 L 855,482" fill="none" fill-opacity="0.9" stroke="#c8ff3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"></path>
+<rect x="40.0" y="484.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#c8ff3a" stroke-width="1.6" /><rect x="40.0" y="484.0" width="210.0" height="92.0" rx="12" fill="#c8ff3a" fill-opacity="0.1" />
+<text x="58.0" y="520.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="start">monitor_user</text>
+<text x="58.0" y="544.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">owns deploy_helper.sh</text>
+<text x="58.0" y="564.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">HOP 4</text>
+<line x1="252.0" y1="530.0" x2="322.0" y2="530.0" stroke="#c8ff3a" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#lm)"/>
+<text x="287.0" y="518.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="middle">overwrites</text>
+<rect x="325.0" y="484.0" width="350.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<rect x="325.0" y="484.0" width="350.0" height="92.0" rx="12" fill="url(#hatch)" fill-opacity="0.5" />
+<text x="343.0" y="516.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">/opt/app/deploy_helper.sh</text>
+<text x="343.0" y="540.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">called by deploy.sh</text>
+<text x="343.0" y="560.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">sudo -u ops_user, NOPASSWD</text>
+<line x1="677.0" y1="530.0" x2="747.0" y2="530.0" stroke="#ffc23a" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<text x="712.0" y="518.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="middle">sudo</text>
+<rect x="750.0" y="484.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" /><rect x="750.0" y="484.0" width="210.0" height="92.0" rx="12" fill="#ffc23a" fill-opacity="0.14" />
+<text x="768.0" y="520.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">ops_user</text>
+<text x="768.0" y="544.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">shell as ops_user</text>
+<rect x="768.0" y="552.0" width="64.0" height="18.0" rx="9.0" fill="#ffc23a" fill-opacity="1" /><text x="800.0" y="564.6" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#0b0a1f" fill-opacity="1" text-anchor="middle">FLAG 4</text>
+<path d="M 855,580 L 855,602" fill="none" fill-opacity="0.9" stroke="#ffc23a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"></path>
+<rect x="40.0" y="604.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" /><rect x="40.0" y="604.0" width="210.0" height="92.0" rx="12" fill="#ffc23a" fill-opacity="0.1" />
+<text x="58.0" y="640.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">ops_user</text>
+<text x="58.0" y="664.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">may run less as root</text>
+<text x="58.0" y="684.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">HOP 5</text>
+<line x1="252.0" y1="650.0" x2="322.0" y2="650.0" stroke="#ffc23a" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mu)"/>
+<text x="287.0" y="638.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="middle">types !</text>
+<rect x="325.0" y="604.0" width="350.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<rect x="325.0" y="604.0" width="350.0" height="92.0" rx="12" fill="url(#hatch)" fill-opacity="0.5" />
+<text x="343.0" y="636.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="15" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">/usr/bin/less</text>
+<text x="343.0" y="660.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">(root) NOPASSWD in sudo -l</text>
+<text x="343.0" y="680.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">a pager can start a shell</text>
+<line x1="677.0" y1="650.0" x2="747.0" y2="650.0" stroke="#ff3f9e" stroke-width="2.4" stroke-opacity="1" stroke-dasharray="6 5" stroke-linecap="round" marker-end="url(#mg)"/>
+<text x="712.0" y="638.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#ff3f9e" fill-opacity="1" text-anchor="middle">sudo less</text>
+<rect x="750.0" y="604.0" width="210.0" height="92.0" rx="12" fill="#120f2e" fill-opacity="1" stroke="#ff3f9e" stroke-width="1.6" /><rect x="750.0" y="604.0" width="210.0" height="92.0" rx="12" fill="#ff3f9e" fill-opacity="0.14" />
+<text x="768.0" y="640.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="16" font-weight="bold" fill="#ff3f9e" fill-opacity="1" text-anchor="start">root</text>
+<text x="768.0" y="664.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#efeaff" fill-opacity="1" text-anchor="start">shell as root</text>
+<rect x="768.0" y="672.0" width="64.0" height="18.0" rx="9.0" fill="#ff3f9e" fill-opacity="1" /><text x="800.0" y="684.6" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10" font-weight="bold" fill="#0b0a1f" fill-opacity="1" text-anchor="middle">FLAG 5</text>
+<text x="40.0" y="742.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">the five weak spots are all ordinary files and rules: nothing needed an exploit, only write access and patience</text>
+</g>
+</svg>

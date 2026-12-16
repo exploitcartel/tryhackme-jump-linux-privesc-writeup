@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" role="img" aria-label="A patch panel with listener ports on the left joined by coloured cables to the shells of each account on the right">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a1f"/><stop offset="1" stop-color="#1b1546"/></linearGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.07"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#5d5890" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="8" stroke="#5d5890" stroke-width="3" stroke-opacity="0.45"/></pattern>
+<clipPath id="all"><rect width="1000" height="700" rx="18"/></clipPath>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ff3f9e"/></marker>
+<marker id="lm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c8ff3a"/></marker>
+<marker id="cy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38d8ff"/></marker>
+<marker id="mu" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a59fc9"/></marker>
+</defs>
+<g clip-path="url(#all)">
+<rect width="1000" height="700" fill="url(#bg)"/><rect width="1000" height="700" fill="url(#dots)"/>
+<text x="40.0" y="50.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="800" fill="#efeaff" fill-opacity="1" text-anchor="start">THE LISTENER BOARD: ONE PORT PER HOP</text>
+<text x="40.0" y="76.0" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">every shell comes back to the AttackBox on its own port; the numbers are read from the screenshots</text>
+<text x="40.0" y="108.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="start">ATTACKBOX  10.128.116.8</text>
+<text x="960.0" y="108.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="12" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="end">TARGET  10.128.178.18</text>
+<rect x="40.0" y="124.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#38d8ff" stroke-width="1.6" />
+<text x="56.0" y="157.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">nc -lvnp 4444</text>
+<rect x="760.0" y="124.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#38d8ff" stroke-width="1.6" />
+<rect x="760.0" y="124.0" width="200.0" height="54.0" rx="10" fill="#38d8ff" fill-opacity="0.1" />
+<text x="774.0" y="147.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="start">recon_user</text>
+<text x="774.0" y="165.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">from port 38816  /  group 1588</text>
+<circle cx="262.0" cy="151.0" r="8.0" fill="#38d8ff" fill-opacity="1"/>
+<circle cx="738.0" cy="151.0" r="8.0" fill="#38d8ff" fill-opacity="1"/>
+<path d="M 270,151 C 420,181 580,181 730,151" fill="none" fill-opacity="1" stroke="#38d8ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="500.0" y="163.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#38d8ff" fill-opacity="1" text-anchor="middle">cron runs the FTP upload</text>
+<rect x="40.0" y="200.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#8c7bff" stroke-width="1.6" />
+<text x="56.0" y="233.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">nc -lvnp 5555</text>
+<rect x="760.0" y="200.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#8c7bff" stroke-width="1.6" />
+<rect x="760.0" y="200.0" width="200.0" height="54.0" rx="10" fill="#8c7bff" fill-opacity="0.1" />
+<text x="774.0" y="223.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#8c7bff" fill-opacity="1" text-anchor="start">dev_user</text>
+<text x="774.0" y="241.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">from port 47360  /  group 1701</text>
+<circle cx="262.0" cy="227.0" r="8.0" fill="#8c7bff" fill-opacity="1"/>
+<circle cx="738.0" cy="227.0" r="8.0" fill="#8c7bff" fill-opacity="1"/>
+<path d="M 270,227 C 420,257 580,257 730,227" fill="none" fill-opacity="1" stroke="#8c7bff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="500.0" y="239.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#8c7bff" fill-opacity="1" text-anchor="middle">scheduled job runs backup.sh</text>
+<rect x="40.0" y="276.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#c8ff3a" stroke-width="1.6" />
+<text x="56.0" y="309.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">nc -lvnp 6666</text>
+<rect x="760.0" y="276.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#c8ff3a" stroke-width="1.6" />
+<rect x="760.0" y="276.0" width="200.0" height="54.0" rx="10" fill="#c8ff3a" fill-opacity="0.1" />
+<text x="774.0" y="299.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="start">monitor_user</text>
+<text x="774.0" y="317.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">from port 42364  /  group 602</text>
+<circle cx="262.0" cy="303.0" r="8.0" fill="#c8ff3a" fill-opacity="1"/>
+<circle cx="738.0" cy="303.0" r="8.0" fill="#c8ff3a" fill-opacity="1"/>
+<path d="M 270,303 C 420,333 580,333 730,303" fill="none" fill-opacity="1" stroke="#c8ff3a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="500.0" y="315.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="middle">healthcheck runs the fake ps</text>
+<rect x="40.0" y="352.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#c8ff3a" stroke-width="1.6" />
+<text x="56.0" y="385.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">nc -lvnp 6666</text>
+<rect x="760.0" y="352.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#c8ff3a" stroke-width="1.6" />
+<rect x="760.0" y="352.0" width="200.0" height="54.0" rx="10" fill="#c8ff3a" fill-opacity="0.1" />
+<text x="774.0" y="375.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="start">monitor_user</text>
+<text x="774.0" y="393.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">from port 55768  /  group 602</text>
+<circle cx="262.0" cy="379.0" r="8.0" fill="#c8ff3a" fill-opacity="1"/>
+<circle cx="738.0" cy="379.0" r="8.0" fill="#c8ff3a" fill-opacity="1"/>
+<path d="M 270,379 C 420,409 580,409 730,379" fill="none" fill-opacity="1" stroke="#c8ff3a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="500.0" y="391.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#c8ff3a" fill-opacity="1" text-anchor="middle">after the reconnect</text>
+<rect x="40.0" y="428.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#5d5890" stroke-width="1.6" />
+<rect x="40.0" y="428.0" width="210.0" height="54.0" rx="10" fill="url(#hatch)" fill-opacity="0.8" />
+<text x="56.0" y="461.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">nc -lvnp 7777</text>
+<rect x="760.0" y="428.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#5d5890" stroke-width="1.6" />
+<rect x="760.0" y="428.0" width="200.0" height="54.0" rx="10" fill="#5d5890" fill-opacity="0.1" />
+<text x="774.0" y="451.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#a59fc9" fill-opacity="1" text-anchor="start">stray listener</text>
+<text x="774.0" y="469.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">started on the target, ^C</text>
+<circle cx="262.0" cy="455.0" r="8.0" fill="#0b0a1f" fill-opacity="1" stroke="#5d5890" stroke-width="2"/>
+<circle cx="738.0" cy="455.0" r="8.0" fill="#0b0a1f" fill-opacity="1" stroke="#5d5890" stroke-width="2"/>
+<line x1="280.0" y1="455.0" x2="470.0" y2="455.0" stroke="#5d5890" stroke-width="3" stroke-opacity="0.8" stroke-dasharray="4 6" stroke-linecap="round" />
+<line x1="530.0" y1="455.0" x2="720.0" y2="455.0" stroke="#5d5890" stroke-width="3" stroke-opacity="0.8" stroke-dasharray="4 6" stroke-linecap="round" />
+<line x1="490.0" y1="446.0" x2="510.0" y2="464.0" stroke="#ff3f9e" stroke-width="3" stroke-opacity="1" stroke-linecap="round" />
+<line x1="510.0" y1="446.0" x2="490.0" y2="464.0" stroke="#ff3f9e" stroke-width="3" stroke-opacity="1" stroke-linecap="round" />
+<text x="500.0" y="481.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="middle">no connection</text>
+<rect x="40.0" y="504.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<text x="56.0" y="537.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">nc -lvnp 8888</text>
+<rect x="760.0" y="504.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#ffc23a" stroke-width="1.6" />
+<rect x="760.0" y="504.0" width="200.0" height="54.0" rx="10" fill="#ffc23a" fill-opacity="0.1" />
+<text x="774.0" y="527.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="start">ops_user</text>
+<text x="774.0" y="545.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">from port 46880  /  group 602</text>
+<circle cx="262.0" cy="531.0" r="8.0" fill="#ffc23a" fill-opacity="1"/>
+<circle cx="738.0" cy="531.0" r="8.0" fill="#ffc23a" fill-opacity="1"/>
+<path d="M 270,531 C 420,561 580,561 730,531" fill="none" fill-opacity="1" stroke="#ffc23a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"><animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.6s" repeatCount="indefinite"/></path>
+<text x="500.0" y="543.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#ffc23a" fill-opacity="1" text-anchor="middle">sudo runs deploy_helper.sh</text>
+<rect x="40.0" y="580.0" width="210.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#ff3f9e" stroke-width="1.6" />
+<text x="56.0" y="613.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="13.5" font-weight="bold" fill="#efeaff" fill-opacity="1" text-anchor="start">no listener</text>
+<rect x="760.0" y="580.0" width="200.0" height="54.0" rx="10" fill="#120f2e" fill-opacity="1" stroke="#ff3f9e" stroke-width="1.6" />
+<rect x="760.0" y="580.0" width="200.0" height="54.0" rx="10" fill="#ff3f9e" fill-opacity="0.1" />
+<text x="774.0" y="603.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="14" font-weight="bold" fill="#ff3f9e" fill-opacity="1" text-anchor="start">root</text>
+<text x="774.0" y="621.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="9.5" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">less inside the ops_user shell</text>
+<circle cx="738.0" cy="607.0" r="8.0" fill="#ff3f9e" fill-opacity="1"/>
+<line x1="270.0" y1="607.0" x2="725.0" y2="607.0" stroke="#ff3f9e" stroke-width="3.4" stroke-opacity="1" stroke-dasharray="8 6" stroke-linecap="round" />
+<circle cx="262.0" cy="607.0" r="8.0" fill="#0b0a1f" fill-opacity="1" stroke="#5d5890" stroke-width="2"/>
+<text x="500.0" y="599.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="10.8" font-weight="bold" fill="#ff3f9e" fill-opacity="1" text-anchor="middle">!/bin/bash in the pager</text>
+<text x="40.0" y="674.0" font-family="Consolas,'SFMono-Regular','Courier New',monospace" font-size="11" font-weight="normal" fill="#a59fc9" fill-opacity="1" text-anchor="start">the second row for 6666 is the same account again: the first reverse shell kept the healthcheck loop busy, so it needed a fresh connection</text>
+</g>
+</svg>
